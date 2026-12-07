@@ -1,0 +1,108 @@
+.page-hero {
+  background:
+    linear-gradient(95deg, rgba(11, 31, 58, 0.92), rgba(11, 31, 58, 0.65)),
+    url("../images/hero-campus.jpg") center/cover no-repeat;
+  color: var(--white);
+  padding: 4.5rem 0;
+}
+
+.breadcrumb {
+  color: var(--gold);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.page-hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.page-hero h1 span {
+  color: var(--gold);
+}
+
+.page-hero-sub {
+  max-width: 600px;
+  color: #e2e8f0;
+}
+
+.section-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-head h2 {
+  font-size: 2rem;
+  color: var(--navy);
+  margin-bottom: 0.6rem;
+}
+
+.section-head p {
+  color: var(--muted);
+}
+
+.pillars-section {
+  padding: 4.5rem 0;
+  background: var(--white);
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.pillar-card {
+  background: var(--offwhite);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 1.75rem;
+}
+
+.pillar-tag {
+  display: inline-block;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.pillar-card h3 {
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+
+.pillar-card p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.gallery-strip {
+  padding: 3.5rem 0;
+  background: var(--offwhite);
+}
+
+.strip-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.strip-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+  border-bottom: 4px solid var(--gold);
+}
+
+@media (max-width: 900px) {
+  .pillars-grid,
+  .strip-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,106 @@
+.page-hero {
+  background:
+    linear-gradient(95deg, rgba(11, 31, 58, 0.92), rgba(11, 31, 58, 0.65)),
+    url("../images/campus-events.jpg") center/cover no-repeat;
+  color: var(--white);
+  padding: 4.5rem 0;
+}
+
+.breadcrumb {
+  color: var(--gold);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.page-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.page-hero h1 span {
+  color: var(--gold);
+}
+
+.page-hero-sub {
+  max-width: 600px;
+  color: #e2e8f0;
+}
+
+.explore-section {
+  padding: 4.5rem 0;
+  background: var(--offwhite);
+}
+
+.filter-bar {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.filter-btn {
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  border: 1px solid var(--navy);
+  background: var(--white);
+  color: var(--navy);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--navy);
+  color: var(--gold);
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.explore-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.explore-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.explore-body {
+  padding: 1.35rem;
+}
+
+.exp-badge {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+}
+
+.explore-body h3 {
+  color: var(--navy);
+  margin-bottom: 0.45rem;
+}
+
+.explore-body p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+}

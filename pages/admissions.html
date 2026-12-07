@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions | Nexus Institute of Technology</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/admissions.css" />
+  </head>
+  <body>
+    <!-- 1. NAVBAR -->
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand">
+          <img src="../images/NIT-logo.webp" alt="NIT Logo" />
+          <span class="brand-text">
+            <strong>NEXUS INSTITUTE</strong>
+            <small>OF TECHNOLOGY</small>
+          </span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button">Menu</button>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="aboutnit.html">About NIT</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html" class="active">Admissions</a>
+          <a href="students.html">Students</a>
+          <a href="staff.html">Staff</a>
+          <a href="library.html">Library</a>
+          <a href="odel.html">ODEL</a>
+          <a href="campuslife.html">Campus Life</a>
+          <a href="explorenit.html">Explore NIT</a>
+          <a href="admissions.html" class="apply-btn">Apply Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 2. PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb">Home &gt; Admissions</p>
+        <h1>Admissions at <span>NIT</span></h1>
+        <p class="page-hero-sub">
+          Join a community of builders, researchers, and problem-solvers. Review
+          entry requirements and submit your online application below.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. APPLICATION STEPS -->
+    <section class="steps-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">HOW TO APPLY</p>
+          <h2>Four-Step Admission Process</h2>
+          <p>
+            Follow these steps to complete your enrollment at Nexus Institute of
+            Technology.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Choose Your Program</h3>
+            <p>
+              Review schools and qualification pathways on our Academics page.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Prepare Documents</h3>
+            <p>
+              Gather academic transcripts, identification, and supporting
+              certificates.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Submit Application</h3>
+            <p>
+              Complete the online intake form below with accurate contact
+              details.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3>Receive Offer &amp; Register</h3>
+            <p>
+              Confirm your admission letter and activate your Student or ODEL
+              portal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ENTRY REQUIREMENTS & ONLINE APPLICATION FORM -->
+    <section class="apply-section" id="applyFormSection">
+      <div class="container apply-grid">
+        <div class="requirements-box">
+          <p class="section-tag">ENTRY CRITERIA</p>
+          <h2>Admission Requirements</h2>
+          <div class="req-item">
+            <h4>Certificate &amp; Diploma Programs</h4>
+            <p>
+              Secondary school completion certificate or recognized equivalent
+              qualification.
+            </p>
+          </div>
+          <div class="req-item">
+            <h4>Undergraduate Degrees</h4>
+            <p>
+              Minimum university entry grade or relevant accredited diploma in a
+              related field.
+            </p>
+          </div>
+          <div class="req-item">
+            <h4>Postgraduate &amp; ODEL Tracks</h4>
+            <p>
+              Bachelor’s degree from an accredited institution plus reliable
+              internet access for ODEL.
+            </p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Online Intake Application</h3>
+          <p class="form-note">
+            Fill in your details to submit a preliminary admission request.
+          </p>
+          <form id="admissionForm">
+            <label for="applicantName">Full Name</label>
+            <input
+              type="text"
+              id="applicantName"
+              placeholder="e.g. Eric Mwania"
+              required
+            />
+
+            <label for="applicantEmail">Email Address</label>
+            <input
+              type="email"
+              id="applicantEmail"
+              placeholder="you@example.com"
+              required
+            />
+
+            <label for="programSelect">Preferred School / Program</label>
+            <select id="programSelect" required>
+              <option value="">-- Select a Program --</option>
+              <option value="Computer Science & IT">
+                Computer Science &amp; IT
+              </option>
+              <option value="Engineering & Robotics">
+                Engineering &amp; Robotics
+              </option>
+              <option value="Business & Management">
+                Business &amp; Management
+              </option>
+              <option value="Applied Sciences">Applied Sciences</option>
+              <option value="Arts & Humanities">Arts &amp; Humanities</option>
+            </select>
+
+            <label for="studyMode">Mode of Study</label>
+            <select id="studyMode" required>
+              <option value="Full-Time Campus">Full-Time Campus</option>
+              <option value="ODEL Distance Learning">
+                ODEL Distance Learning
+              </option>
+            </select>
+
+            <button type="submit" class="btn btn-gold full-btn">
+              Submit Application
+            </button>
+          </form>
+          <p id="admissionStatus" class="status-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FOOTER -->
+    <footer class="site-footer" id="footerContact">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand">
+            <img src="../images/NIT-logo.webp" alt="NIT Logo" />
+            <span class="brand-text">
+              <strong>NEXUS INSTITUTE</strong>
+              <small>OF TECHNOLOGY</small>
+            </span>
+          </div>
+          <p class="footer-tagline">Learn. Innovate. Excel.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="aboutnit.html">About NIT</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+        </div>
+        <div>
+          <h4>Student Services</h4>
+          <a href="students.html">Students</a>
+          <a href="staff.html">Staff</a>
+          <a href="library.html">Library</a>
+          <a href="odel.html">ODEL</a>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <p>NIT Main Campus</p>
+          <p>admissions@nit.edu</p>
+          <p>support@nit.edu</p>
+        </div>
+        <div>
+          <h4>Portal Check</h4>
+          <form id="quickCheckForm" class="check-form">
+            <input
+              type="email"
+              id="checkEmail"
+              placeholder="you@nit.edu"
+              required
+            />
+            <input
+              type="password"
+              id="checkPassword"
+              placeholder="Password (6+ chars)"
+              required
+            />
+            <button type="submit" class="btn btn-gold">Verify</button>
+          </form>
+          <p id="checkResult" class="check-result"></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© Nexus Institute of Technology. All rights reserved.</span>
+        <a href="campuslife.html">Campus Life</a>
+      </div>
+    </footer>
+
+    <script src="../main.js"></script>
+  </body>
+</html>

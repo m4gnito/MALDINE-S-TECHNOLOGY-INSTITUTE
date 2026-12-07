@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ODEL Portal Login | Nexus Institute of Technology</title>
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body
+    style="
+      background: var(--offwhite);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    "
+  >
+    <div
+      style="
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-top: 5px solid var(--gold);
+        border-radius: 10px;
+        max-width: 420px;
+        width: 100%;
+        padding: 2rem;
+        box-shadow: 0 10px 25px rgba(11, 31, 58, 0.08);
+      "
+    >
+      <div style="text-align: center; margin-bottom: 1.5rem">
+        <img
+          src="../../images/NIT-logo.webp"
+          alt="NIT Logo"
+          style="
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            margin: 0 auto 0.6rem;
+          "
+        />
+        <h2 style="color: var(--navy)">ODEL E-Learning Sign In</h2>
+        <p style="color: var(--muted); font-size: 0.88rem">
+          Enter your <code>.edu</code> email and password (6+ chars) to access
+          virtual classes.
+        </p>
+      </div>
+
+      <form
+        class="portal-login-form"
+        data-portal-name="ODEL E-Learning"
+        data-redirect="../odel.html"
+      >
+        <label
+          style="
+            display: block;
+            font-weight: 600;
+            color: var(--navy);
+            font-size: 0.88rem;
+            margin-bottom: 0.35rem;
+          "
+          >Learner Email</label
+        >
+        <input
+          type="email"
+          class="portal-email"
+          placeholder="learner@nit.edu"
+          required
+          style="
+            width: 100%;
+            padding: 0.65rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+          "
+        />
+
+        <label
+          style="
+            display: block;
+            font-weight: 600;
+            color: var(--navy);
+            font-size: 0.88rem;
+            margin-bottom: 0.35rem;
+          "
+          >Password</label
+        >
+        <input
+          type="password"
+          class="portal-pass"
+          placeholder="Enter password"
+          required
+          style="
+            width: 100%;
+            padding: 0.65rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            margin-bottom: 1.1rem;
+          "
+        />
+
+        <button type="submit" class="btn btn-gold" style="width: 100%">
+          Authorize &amp; Launch ODEL
+        </button>
+      </form>
+
+      <p
+        class="portal-feedback"
+        style="margin-top: 0.9rem; font-weight: 600; font-size: 0.9rem"
+      ></p>
+      <a
+        href="../index.html"
+        style="
+          display: inline-block;
+          margin-top: 1rem;
+          font-size: 0.85rem;
+          color: var(--navy);
+          font-weight: 600;
+        "
+        >← Back to Home</a
+      >
+    </div>
+
+    <script src="../../main.js"></script>
+  </body>
+</html>
